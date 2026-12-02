@@ -1,0 +1,29 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.zamo",
+      "sha256_cert_fingerprints": [
+        "D0:4D:07:29:41:D1:A9:D1:98:16:B0:73:89:85:3D:DA:CA:6C:BC:96:93:5D:46:92:07:77:2C:AB:8D:5A:10:4C",
+        "50:CF:03:6A:DE:2C:5F:60:BD:81:71:09:70:80:BC:C2:20:E7:F8:37:C9:D2:27:84:D6:FD:11:A2:0B:D0:91:DC",
+        "87:22:B8:45:B7:F7:29:1B:D1:8A:F1:E5:DC:63:39:FD:A0:E1:6F:7B:21:EC:50:01:A1:EB:98:5C:91:53:8D:46"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.zamo.dev",
+      "sha256_cert_fingerprints": [
+        "23:B9:B1:A9:E2:A2:BA:F3:F1:18:75:17:A3:38:22:62:76:55:3F:24:8D:76:E9:05:53:1E:B3:A2:F9:FB:F0:CE",
+        "87:22:B8:45:B7:F7:29:1B:D1:8A:F1:E5:DC:63:39:FD:A0:E1:6F:7B:21:EC:50:01:A1:EB:98:5C:91:53:8D:46"
+      ]
+    }
+  }
+]

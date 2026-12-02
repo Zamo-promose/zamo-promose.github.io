@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Open this link in Zamo</title>
+<style>
+:root{--bg:#f7f6fb;--card:#fff;--text:#1b1b22;--muted:#5d5d6b;--accent:#5b2fd6;--line:#e4e2ee}
+@media (prefers-color-scheme:dark){:root{--bg:#0e0e10;--card:#1a1a1f;--text:#ececf1;--muted:#a1a1aa;--accent:#a98bff;--line:#34343c}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif}
+main{max-width:720px;margin:0 auto;padding:24px 16px 48px}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:16px}
+.logo{font-weight:800;font-size:22px;color:var(--accent);text-decoration:none}
+select{font:inherit;padding:6px 10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--text);max-width:100%}
+article{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 20px 8px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:18px;margin:24px 0 4px}
+.muted{color:var(--muted);font-size:14px;margin:0 0 12px}
+a{color:var(--accent)}
+ol{padding-inline-start:22px}
+footer{margin-top:16px;font-size:14px;color:var(--muted)}
+
+[hidden]{display:none!important}
+.btn{display:block;width:100%;text-align:center;font:inherit;font-weight:700;font-size:18px;padding:14px 16px;border-radius:14px;border:0;margin:12px 0;cursor:pointer;text-decoration:none}
+.primary{background:var(--accent);color:#fff}
+.secondary{background:transparent;color:var(--accent);border:2px solid var(--accent)}
+.quiet{background:transparent;color:var(--muted);font-weight:600;font-size:16px;text-decoration:underline}
+.ok{color:var(--accent);font-weight:600;text-align:center}
+</style>
+</head>
+<body>
+<main>
+<header>
+<span class="logo">Zamo</span>
+<select id="lang" aria-label="Language"><option value="en">English</option><option value="ru">Русский</option><option value="kk">Қазақша</option><option value="uk">Українська</option><option value="es">Español</option><option value="pt-BR">Português (Brasil)</option><option value="pt-PT">Português (Portugal)</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="pl">Polski</option><option value="cs">Čeština</option><option value="sk">Slovenčina</option><option value="ro">Română</option><option value="hu">Magyar</option><option value="el">Ελληνικά</option><option value="nl">Nederlands</option><option value="sv">Svenska</option><option value="da">Dansk</option><option value="nb">Norsk bokmål</option><option value="fi">Suomi</option><option value="tr">Türkçe</option><option value="ar">العربية</option><option value="he">עברית</option><option value="hi">हिन्दी</option><option value="bn">বাংলা</option><option value="ur">اردو</option><option value="ta">தமிழ்</option><option value="te">తెలుగు</option><option value="mr">मराठी</option><option value="id">Bahasa Indonesia</option><option value="ms">Bahasa Melayu</option><option value="vi">Tiếng Việt</option><option value="th">ไทย</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="fa">فارسی</option><option value="uz">O‘zbekcha</option><option value="ca">Català</option><option value="hr">Hrvatski</option></select>
+</header>
+<article lang="en" dir="ltr" data-title="Open this link in Zamo">
+<h1>Open this link in Zamo</h1>
+<p>This is a Zamo record. If Zamo is installed, the link opens in it.</p>
+<p class="broken muted" hidden>This link is incomplete. Ask the sender to send it again.</p>
+<a class="btn primary open" href="#" hidden>Open in Zamo</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">Install from Google Play</a>
+<button class="btn quiet copy" type="button" hidden>Copy link</button>
+<p class="ok copied" hidden>Copied — now open Zamo, it will find the record.</p>
+<p class="muted">The record data is in the link after “#” and is not sent to this site.</p>
+</article>
+<article lang="ru" dir="ltr" data-title="Откройте эту ссылку в Zamo" hidden>
+<h1>Откройте эту ссылку в Zamo</h1>
+<p>Это запись Zamo. Если Zamo установлен, ссылка откроется в нём.</p>
+<p class="broken muted" hidden>Ссылка неполная. Попросите отправить её ещё раз.</p>
+<a class="btn primary open" href="#" hidden>Открыть в Zamo</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">Установить из Google Play</a>
+<button class="btn quiet copy" type="button" hidden>Скопировать ссылку</button>
+<p class="ok copied" hidden>Скопировано — откройте Zamo, он найдёт запись.</p>
+<p class="muted">Данные записи — в ссылке после «#», на этот сайт они не отправляются.</p>
+</article>
+<article lang="kk" dir="ltr" data-title="Бұл сілтемені Zamo-да ашыңыз" hidden>
+<h1>Бұл сілтемені Zamo-да ашыңыз</h1>
+<p>Бұл — Zamo жазбасы. Zamo орнатылған болса, сілтеме соның ішінде ашылады.</p>
+<p class="broken muted" hidden>Сілтеме толық емес. Жіберушіден қайта жіберуді сұраңыз.</p>
+<a class="btn primary open" href="#" hidden>Zamo-да ашу</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">Google Play-ден орнату</a>
+<button class="btn quiet copy" type="button" hidden>Сілтемені көшіру</button>
+<p class="ok copied" hidden>Көшірілді — Zamo-ны ашыңыз, ол жазбаны өзі табады.</p>
+<p class="muted">Жазба деректері сілтемеде «#» белгісінен кейін тұр және бұл сайтқа жіберілмейді.</p>
+</article>
+<article lang="uk" dir="ltr" data-title="Відкрийте це посилання в Zamo" hidden>
+<h1>Відкрийте це посилання в Zamo</h1>
+<p>Це запис Zamo. Якщо Zamo встановлено, посилання відкриється в ньому.</p>
+<p class="broken muted" hidden>Посилання неповне. Попросіть надіслати його ще раз.</p>
+<a class="btn primary open" href="#" hidden>Відкрити в Zamo</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">Встановити з Google Play</a>
+<button class="btn quiet copy" type="button" hidden>Скопіювати посилання</button>
+<p class="ok copied" hidden>Скопійовано — відкрийте Zamo, він знайде запис.</p>
+<p class="muted">Дані запису — у посиланні після «#», на цей сайт вони не надсилаються.</p>
+</article>
+<article lang="es" dir="ltr" data-title="Abre este enlace en Zamo" hidden>
+<h1>Abre este enlace en Zamo</h1>
+<p>Es un registro de Zamo. Si tienes Zamo instalado, el enlace se abrirá en la app.</p>
+<p class="broken muted" hidden>El enlace está incompleto. Pide que te lo vuelvan a enviar.</p>
+<a class="btn primary open" href="#" hidden>Abrir en Zamo</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">Instalar desde Google Play</a>
+<button class="btn quiet copy" type="button" hidden>Copiar enlace</button>
+<p class="ok copied" hidden>Copiado: abre Zamo y encontrará el registro.</p>
+<p class="muted">Los datos del registro van en el enlace después de «#» y no se envían a este sitio.</p>
+</article>
+<article lang="pt-BR" dir="ltr" data-title="Abra este link no Zamo" hidden>
+<h1>Abra este link no Zamo</h1>
+<p>Este é um registro do Zamo. Se o Zamo estiver instalado, o link abre nele.</p>
+<p class="broken muted" hidden>Este link está incompleto. Peça para enviarem de novo.</p>
+<a class="btn primary open" href="#" hidden>Abrir no Zamo</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">Instalar pelo Google Play</a>
+<button class="btn quiet copy" type="button" hidden>Copiar link</button>
+<p class="ok copied" hidden>Copiado — agora abra o Zamo, ele vai encontrar o registro.</p>
+<p class="muted">Os dados do registro ficam no link depois de “#” e não são enviados a este site.</p>
+</article>
+<article lang="pt-PT" dir="ltr" data-title="Abra esta ligação no Zamo" hidden>
+<h1>Abra esta ligação no Zamo</h1>
+<p>Este é um registo do Zamo. Se o Zamo estiver instalado, a ligação abre nele.</p>
+<p class="broken muted" hidden>Esta ligação está incompleta. Peça que a enviem novamente.</p>
+<a class="btn primary open" href="#" hidden>Abrir no Zamo</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">Instalar a partir do Google Play</a>
+<button class="btn quiet copy" type="button" hidden>Copiar ligação</button>
+<p class="ok copied" hidden>Copiado — agora abra o Zamo, ele encontra o registo.</p>
+<p class="muted">Os dados do registo estão na ligação depois de «#» e não são enviados para este site.</p>
+</article>
+<article lang="fr" dir="ltr" data-title="Ouvrez ce lien dans Zamo" hidden>
+<h1>Ouvrez ce lien dans Zamo</h1>
+<p>C’est un enregistrement Zamo. Si Zamo est installé, le lien s’ouvre dans l’app.</p>
+<p class="broken muted" hidden>Ce lien est incomplet. Demandez à l’expéditeur de le renvoyer.</p>
+<a class="btn primary open" href="#" hidden>Ouvrir dans Zamo</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">Installer depuis Google Play</a>
+<button class="btn quiet copy" type="button" hidden>Copier le lien</button>
+<p class="ok copied" hidden>Copié — ouvrez maintenant Zamo, il trouvera l’enregistrement.</p>
+<p class="muted">Les données de l’enregistrement se trouvent dans le lien après « # » et ne sont pas envoyées à ce site.</p>
+</article>
+<article lang="de" dir="ltr" data-title="Öffne diesen Link in Zamo" hidden>
+<h1>Öffne diesen Link in Zamo</h1>
+<p>Das ist ein Zamo-Eintrag. Ist Zamo installiert, öffnet sich der Link darin.</p>
+<p class="broken muted" hidden>Der Link ist unvollständig. Bitte den Absender, ihn noch einmal zu schicken.</p>
+<a class="btn primary open" href="#" hidden>In Zamo öffnen</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">Bei Google Play installieren</a>
+<button class="btn quiet copy" type="button" hidden>Link kopieren</button>
+<p class="ok copied" hidden>Kopiert – öffne jetzt Zamo, es findet den Eintrag.</p>
+<p class="muted">Die Daten des Eintrags stehen im Link nach „#“ und werden nicht an diese Website gesendet.</p>
+</article>
+<article lang="it" dir="ltr" data-title="Apri questo link in Zamo" hidden>
+<h1>Apri questo link in Zamo</h1>
+<p>È un registro di Zamo. Se Zamo è installato, il link si apre nell’app.</p>
+<p class="broken muted" hidden>Il link è incompleto. Chiedi di inviarlo di nuovo.</p>
+<a class="btn primary open" href="#" hidden>Apri in Zamo</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">Installa da Google Play</a>
+<button class="btn quiet copy" type="button" hidden>Copia link</button>
+<p class="ok copied" hidden>Copiato: ora apri Zamo, troverà il registro.</p>
+<p class="muted">I dati del registro sono nel link dopo «#» e non vengono inviati a questo sito.</p>
+</article>
+<article lang="pl" dir="ltr" data-title="Otwórz ten link w Zamo" hidden>
+<h1>Otwórz ten link w Zamo</h1>
+<p>To wpis Zamo. Jeśli masz zainstalowane Zamo, link otworzy się w aplikacji.</p>
+<p class="broken muted" hidden>Link jest niekompletny. Poproś o ponowne wysłanie.</p>
+<a class="btn primary open" href="#" hidden>Otwórz w Zamo</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">Zainstaluj z Google Play</a>
+<button class="btn quiet copy" type="button" hidden>Kopiuj link</button>
+<p class="ok copied" hidden>Skopiowano — teraz otwórz Zamo, znajdzie wpis.</p>
+<p class="muted">Dane wpisu są w linku po znaku „#” i nie są wysyłane do tej strony.</p>
+</article>
+<article lang="cs" dir="ltr" data-title="Otevřete tento odkaz v Zamo" hidden>
+<h1>Otevřete tento odkaz v Zamo</h1>
+<p>Toto je záznam Zamo. Pokud máte Zamo nainstalované, odkaz se otevře v něm.</p>
+<p class="broken muted" hidden>Odkaz je neúplný. Požádejte odesílatele, ať ho pošle znovu.</p>
+<a class="btn primary open" href="#" hidden>Otevřít v Zamo</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">Nainstalovat z Google Play</a>
+<button class="btn quiet copy" type="button" hidden>Kopírovat odkaz</button>
+<p class="ok copied" hidden>Zkopírováno — nyní otevřete Zamo, záznam najde.</p>
+<p class="muted">Data záznamu jsou v odkazu za znakem „#“ a na tento web se neodesílají.</p>
+</article>
+<article lang="sk" dir="ltr" data-title="Otvorte tento odkaz v Zamo" hidden>
+<h1>Otvorte tento odkaz v Zamo</h1>
+<p>Toto je záznam Zamo. Ak máte Zamo nainštalované, odkaz sa otvorí v ňom.</p>
+<p class="broken muted" hidden>Odkaz je neúplný. Požiadajte odosielateľa, aby ho poslal znova.</p>
+<a class="btn primary open" href="#" hidden>Otvoriť v Zamo</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">Inštalovať z Google Play</a>
+<button class="btn quiet copy" type="button" hidden>Kopírovať odkaz</button>
+<p class="ok copied" hidden>Skopírované — teraz otvorte Zamo, záznam nájde.</p>
+<p class="muted">Údaje záznamu sú v odkaze za znakom „#“ a na túto stránku sa neodosielajú.</p>
+</article>
+<article lang="ro" dir="ltr" data-title="Deschideți acest link în Zamo" hidden>
+<h1>Deschideți acest link în Zamo</h1>
+<p>Aceasta este o înregistrare Zamo. Dacă Zamo este instalat, linkul se deschide în aplicație.</p>
+<p class="broken muted" hidden>Linkul este incomplet. Cereți să vi-l trimită din nou.</p>
+<a class="btn primary open" href="#" hidden>Deschide în Zamo</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">Instalează din Google Play</a>
+<button class="btn quiet copy" type="button" hidden>Copiază linkul</button>
+<p class="ok copied" hidden>Copiat — acum deschideți Zamo, va găsi înregistrarea.</p>
+<p class="muted">Datele înregistrării sunt în link după „#” și nu se trimit către acest site.</p>
+</article>
+<article lang="hu" dir="ltr" data-title="Nyissa meg ezt a linket a Zamóban" hidden>
+<h1>Nyissa meg ezt a linket a Zamóban</h1>
+<p>Ez egy Zamo-bejegyzés. Ha a Zamo telepítve van, a link abban nyílik meg.</p>
+<p class="broken muted" hidden>A link hiányos. Kérje meg a küldőt, hogy küldje el újra.</p>
+<a class="btn primary open" href="#" hidden>Megnyitás a Zamóban</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">Telepítés a Google Playről</a>
+<button class="btn quiet copy" type="button" hidden>Link másolása</button>
+<p class="ok copied" hidden>Kimásolva — most nyissa meg a Zamót, megtalálja a bejegyzést.</p>
+<p class="muted">A bejegyzés adatai a linkben a „#” után vannak, és nem kerülnek erre az oldalra.</p>
+</article>
+<article lang="el" dir="ltr" data-title="Ανοίξτε αυτόν τον σύνδεσμο στο Zamo" hidden>
+<h1>Ανοίξτε αυτόν τον σύνδεσμο στο Zamo</h1>
+<p>Αυτή είναι μια καταχώριση Zamo. Αν το Zamo είναι εγκατεστημένο, ο σύνδεσμος ανοίγει σε αυτό.</p>
+<p class="broken muted" hidden>Ο σύνδεσμος είναι ελλιπής. Ζητήστε να σας τον στείλουν ξανά.</p>
+<a class="btn primary open" href="#" hidden>Άνοιγμα στο Zamo</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">Εγκατάσταση από το Google Play</a>
+<button class="btn quiet copy" type="button" hidden>Αντιγραφή συνδέσμου</button>
+<p class="ok copied" hidden>Αντιγράφηκε — ανοίξτε τώρα το Zamo, θα βρει την καταχώριση.</p>
+<p class="muted">Τα δεδομένα της καταχώρισης βρίσκονται στον σύνδεσμο μετά το «#» και δεν αποστέλλονται σε αυτόν τον ιστότοπο.</p>
+</article>
+<article lang="nl" dir="ltr" data-title="Open deze link in Zamo" hidden>
+<h1>Open deze link in Zamo</h1>
+<p>Dit is een Zamo-afspraak. Als Zamo is geïnstalleerd, opent de link daarin.</p>
+<p class="broken muted" hidden>Deze link is onvolledig. Vraag de afzender hem opnieuw te sturen.</p>
+<a class="btn primary open" href="#" hidden>Openen in Zamo</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">Installeren via Google Play</a>
+<button class="btn quiet copy" type="button" hidden>Link kopiëren</button>
+<p class="ok copied" hidden>Gekopieerd — open nu Zamo, dan vindt het de afspraak.</p>
+<p class="muted">De gegevens staan in de link na ‘#’ en worden niet naar deze site verstuurd.</p>
+</article>
+<article lang="sv" dir="ltr" data-title="Öppna den här länken i Zamo" hidden>
+<h1>Öppna den här länken i Zamo</h1>
+<p>Det här är en Zamo-post. Om Zamo är installerat öppnas länken där.</p>
+<p class="broken muted" hidden>Länken är ofullständig. Be avsändaren skicka den igen.</p>
+<a class="btn primary open" href="#" hidden>Öppna i Zamo</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">Installera från Google Play</a>
+<button class="btn quiet copy" type="button" hidden>Kopiera länk</button>
+<p class="ok copied" hidden>Kopierat – öppna nu Zamo, så hittar den posten.</p>
+<p class="muted">Postens data finns i länken efter ”#” och skickas inte till den här webbplatsen.</p>
+</article>
+<article lang="da" dir="ltr" data-title="Åbn dette link i Zamo" hidden>
+<h1>Åbn dette link i Zamo</h1>
+<p>Dette er en Zamo-post. Hvis Zamo er installeret, åbner linket i appen.</p>
+<p class="broken muted" hidden>Linket er ufuldstændigt. Bed afsenderen sende det igen.</p>
+<a class="btn primary open" href="#" hidden>Åbn i Zamo</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">Installer fra Google Play</a>
+<button class="btn quiet copy" type="button" hidden>Kopiér link</button>
+<p class="ok copied" hidden>Kopieret – åbn nu Zamo, så finder den posten.</p>
+<p class="muted">Postens data står i linket efter “#” og sendes ikke til dette websted.</p>
+</article>
+<article lang="nb" dir="ltr" data-title="Åpne denne lenken i Zamo" hidden>
+<h1>Åpne denne lenken i Zamo</h1>
+<p>Dette er en Zamo-oppføring. Hvis Zamo er installert, åpnes lenken der.</p>
+<p class="broken muted" hidden>Lenken er ufullstendig. Be avsenderen sende den på nytt.</p>
+<a class="btn primary open" href="#" hidden>Åpne i Zamo</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">Installer fra Google Play</a>
+<button class="btn quiet copy" type="button" hidden>Kopier lenke</button>
+<p class="ok copied" hidden>Kopiert – åpne nå Zamo, så finner den oppføringen.</p>
+<p class="muted">Dataene står i lenken etter «#» og sendes ikke til dette nettstedet.</p>
+</article>
+<article lang="fi" dir="ltr" data-title="Avaa tämä linkki Zamossa" hidden>
+<h1>Avaa tämä linkki Zamossa</h1>
+<p>Tämä on Zamo-merkintä. Jos Zamo on asennettu, linkki avautuu siinä.</p>
+<p class="broken muted" hidden>Linkki on vajaa. Pyydä lähettäjää lähettämään se uudelleen.</p>
+<a class="btn primary open" href="#" hidden>Avaa Zamossa</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">Asenna Google Playsta</a>
+<button class="btn quiet copy" type="button" hidden>Kopioi linkki</button>
+<p class="ok copied" hidden>Kopioitu – avaa nyt Zamo, se löytää merkinnän.</p>
+<p class="muted">Merkinnän tiedot ovat linkissä ”#”-merkin jälkeen, eikä niitä lähetetä tälle sivustolle.</p>
+</article>
+<article lang="tr" dir="ltr" data-title="Bu bağlantıyı Zamo’da açın" hidden>
+<h1>Bu bağlantıyı Zamo’da açın</h1>
+<p>Bu bir Zamo kaydı. Zamo yüklüyse bağlantı uygulamada açılır.</p>
+<p class="broken muted" hidden>Bağlantı eksik. Gönderenden tekrar göndermesini isteyin.</p>
+<a class="btn primary open" href="#" hidden>Zamo’da aç</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">Google Play’den yükle</a>
+<button class="btn quiet copy" type="button" hidden>Bağlantıyı kopyala</button>
+<p class="ok copied" hidden>Kopyalandı — şimdi Zamo’yu açın, kaydı bulacak.</p>
+<p class="muted">Kayıt verileri bağlantıda “#” işaretinden sonradır ve bu siteye gönderilmez.</p>
+</article>
+<article lang="ar" dir="rtl" data-title="افتح هذا الرابط في Zamo" hidden>
+<h1>افتح هذا الرابط في Zamo</h1>
+<p>هذا سجل من Zamo. إذا كان Zamo مثبتًا، فسيُفتح الرابط فيه.</p>
+<p class="broken muted" hidden>الرابط غير مكتمل. اطلب من المرسل إرساله مرة أخرى.</p>
+<a class="btn primary open" href="#" hidden>فتح في Zamo</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">التثبيت من Google Play</a>
+<button class="btn quiet copy" type="button" hidden>نسخ الرابط</button>
+<p class="ok copied" hidden>تم النسخ — افتح Zamo الآن وسيجد السجل.</p>
+<p class="muted">بيانات السجل موجودة في الرابط بعد «#» ولا تُرسل إلى هذا الموقع.</p>
+</article>
+<article lang="he" dir="rtl" data-title="פתחו את הקישור הזה ב-Zamo" hidden>
+<h1>פתחו את הקישור הזה ב-Zamo</h1>
+<p>זו רשומה של Zamo. אם Zamo מותקן, הקישור ייפתח בו.</p>
+<p class="broken muted" hidden>הקישור חלקי. בקשו מהשולח לשלוח אותו שוב.</p>
+<a class="btn primary open" href="#" hidden>פתיחה ב-Zamo</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">התקנה מ-Google Play</a>
+<button class="btn quiet copy" type="button" hidden>העתקת הקישור</button>
+<p class="ok copied" hidden>הועתק — עכשיו פתחו את Zamo והוא ימצא את הרשומה.</p>
+<p class="muted">נתוני הרשומה נמצאים בקישור אחרי „#” ואינם נשלחים לאתר הזה.</p>
+</article>
+<article lang="hi" dir="ltr" data-title="इस लिंक को Zamo में खोलें" hidden>
+<h1>इस लिंक को Zamo में खोलें</h1>
+<p>यह Zamo का रिकॉर्ड है। अगर Zamo इंस्टॉल है, तो लिंक उसी में खुलेगा।</p>
+<p class="broken muted" hidden>लिंक अधूरा है। भेजने वाले से इसे दोबारा भेजने को कहें।</p>
+<a class="btn primary open" href="#" hidden>Zamo में खोलें</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">Google Play से इंस्टॉल करें</a>
+<button class="btn quiet copy" type="button" hidden>लिंक कॉपी करें</button>
+<p class="ok copied" hidden>कॉपी हो गया — अब Zamo खोलें, वह रिकॉर्ड ढूँढ लेगा।</p>
+<p class="muted">रिकॉर्ड का डेटा लिंक में “#” के बाद है और इस साइट पर नहीं भेजा जाता।</p>
+</article>
+<article lang="bn" dir="ltr" data-title="এই লিংকটি Zamo-তে খুলুন" hidden>
+<h1>এই লিংকটি Zamo-তে খুলুন</h1>
+<p>এটি একটি Zamo রেকর্ড। Zamo ইনস্টল থাকলে লিংকটি সেখানেই খুলবে।</p>
+<p class="broken muted" hidden>লিংকটি অসম্পূর্ণ। প্রেরককে আবার পাঠাতে বলুন।</p>
+<a class="btn primary open" href="#" hidden>Zamo-তে খুলুন</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">Google Play থেকে ইনস্টল করুন</a>
+<button class="btn quiet copy" type="button" hidden>লিংক কপি করুন</button>
+<p class="ok copied" hidden>কপি হয়েছে — এখন Zamo খুলুন, এটি রেকর্ডটি খুঁজে নেবে।</p>
+<p class="muted">রেকর্ডের ডেটা লিংকে “#”-এর পরে থাকে এবং এই সাইটে পাঠানো হয় না।</p>
+</article>
+<article lang="ur" dir="rtl" data-title="یہ لنک Zamo میں کھولیں" hidden>
+<h1>یہ لنک Zamo میں کھولیں</h1>
+<p>یہ Zamo کا ریکارڈ ہے۔ اگر Zamo انسٹال ہے تو لنک اسی میں کھلے گا۔</p>
+<p class="broken muted" hidden>لنک نامکمل ہے۔ بھیجنے والے سے دوبارہ بھیجنے کو کہیں۔</p>
+<a class="btn primary open" href="#" hidden>Zamo میں کھولیں</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">Google Play سے انسٹال کریں</a>
+<button class="btn quiet copy" type="button" hidden>لنک کاپی کریں</button>
+<p class="ok copied" hidden>کاپی ہو گیا — اب Zamo کھولیں، وہ ریکارڈ ڈھونڈ لے گا۔</p>
+<p class="muted">ریکارڈ کا ڈیٹا لنک میں «#» کے بعد ہے اور اس سائٹ کو نہیں بھیجا جاتا۔</p>
+</article>
+<article lang="ta" dir="ltr" data-title="இந்த இணைப்பை Zamo-வில் திறக்கவும்" hidden>
+<h1>இந்த இணைப்பை Zamo-வில் திறக்கவும்</h1>
+<p>இது ஒரு Zamo பதிவு. Zamo நிறுவப்பட்டிருந்தால், இணைப்பு அதிலேயே திறக்கும்.</p>
+<p class="broken muted" hidden>இணைப்பு முழுமையாக இல்லை. அனுப்பியவரை மீண்டும் அனுப்பச் சொல்லுங்கள்.</p>
+<a class="btn primary open" href="#" hidden>Zamo-வில் திற</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">Google Play-இலிருந்து நிறுவு</a>
+<button class="btn quiet copy" type="button" hidden>இணைப்பை நகலெடு</button>
+<p class="ok copied" hidden>நகலெடுக்கப்பட்டது — இப்போது Zamo-வைத் திறக்கவும், அது பதிவைக் கண்டுபிடிக்கும்.</p>
+<p class="muted">பதிவின் தரவு இணைப்பில் “#” க்குப் பின் உள்ளது; இந்தத் தளத்துக்கு அனுப்பப்படுவதில்லை.</p>
+</article>
+<article lang="te" dir="ltr" data-title="ఈ లింక్‌ను Zamo‌లో తెరవండి" hidden>
+<h1>ఈ లింక్‌ను Zamo‌లో తెరవండి</h1>
+<p>ఇది Zamo రికార్డు. Zamo ఇన్‌స్టాల్ అయి ఉంటే, లింక్ అందులోనే తెరుచుకుంటుంది.</p>
+<p class="broken muted" hidden>లింక్ అసంపూర్ణంగా ఉంది. పంపినవారిని మళ్లీ పంపమని అడగండి.</p>
+<a class="btn primary open" href="#" hidden>Zamo‌లో తెరువు</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">Google Play నుండి ఇన్‌స్టాల్ చేయండి</a>
+<button class="btn quiet copy" type="button" hidden>లింక్ కాపీ చేయండి</button>
+<p class="ok copied" hidden>కాపీ అయింది — ఇప్పుడు Zamo తెరవండి, అది రికార్డును కనుగొంటుంది.</p>
+<p class="muted">రికార్డు డేటా లింక్‌లో “#” తర్వాత ఉంటుంది, ఈ సైట్‌కు పంపబడదు.</p>
+</article>
+<article lang="mr" dir="ltr" data-title="ही लिंक Zamo मध्ये उघडा" hidden>
+<h1>ही लिंक Zamo मध्ये उघडा</h1>
+<p>ही Zamo ची नोंद आहे. Zamo इंस्टॉल असल्यास लिंक त्यातच उघडेल.</p>
+<p class="broken muted" hidden>लिंक अपूर्ण आहे. पाठवणाऱ्याला ती पुन्हा पाठवायला सांगा.</p>
+<a class="btn primary open" href="#" hidden>Zamo मध्ये उघडा</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">Google Play वरून इंस्टॉल करा</a>
+<button class="btn quiet copy" type="button" hidden>लिंक कॉपी करा</button>
+<p class="ok copied" hidden>कॉपी झाली — आता Zamo उघडा, तो नोंद शोधेल.</p>
+<p class="muted">नोंदीचा डेटा लिंकमध्ये “#” नंतर असतो आणि या साइटला पाठवला जात नाही.</p>
+</article>
+<article lang="id" dir="ltr" data-title="Buka tautan ini di Zamo" hidden>
+<h1>Buka tautan ini di Zamo</h1>
+<p>Ini catatan Zamo. Jika Zamo terpasang, tautan akan terbuka di sana.</p>
+<p class="broken muted" hidden>Tautan tidak lengkap. Minta pengirim mengirimkannya lagi.</p>
+<a class="btn primary open" href="#" hidden>Buka di Zamo</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">Pasang dari Google Play</a>
+<button class="btn quiet copy" type="button" hidden>Salin tautan</button>
+<p class="ok copied" hidden>Tersalin — sekarang buka Zamo, ia akan menemukan catatannya.</p>
+<p class="muted">Data catatan ada di tautan setelah “#” dan tidak dikirim ke situs ini.</p>
+</article>
+<article lang="ms" dir="ltr" data-title="Buka pautan ini dalam Zamo" hidden>
+<h1>Buka pautan ini dalam Zamo</h1>
+<p>Ini rekod Zamo. Jika Zamo dipasang, pautan akan dibuka di dalamnya.</p>
+<p class="broken muted" hidden>Pautan tidak lengkap. Minta pengirim menghantarnya semula.</p>
+<a class="btn primary open" href="#" hidden>Buka dalam Zamo</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">Pasang dari Google Play</a>
+<button class="btn quiet copy" type="button" hidden>Salin pautan</button>
+<p class="ok copied" hidden>Disalin — sekarang buka Zamo, ia akan menemui rekod itu.</p>
+<p class="muted">Data rekod berada dalam pautan selepas “#” dan tidak dihantar ke laman ini.</p>
+</article>
+<article lang="vi" dir="ltr" data-title="Mở liên kết này trong Zamo" hidden>
+<h1>Mở liên kết này trong Zamo</h1>
+<p>Đây là một bản ghi Zamo. Nếu đã cài Zamo, liên kết sẽ mở trong ứng dụng.</p>
+<p class="broken muted" hidden>Liên kết không đầy đủ. Hãy nhờ người gửi gửi lại.</p>
+<a class="btn primary open" href="#" hidden>Mở trong Zamo</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">Cài đặt từ Google Play</a>
+<button class="btn quiet copy" type="button" hidden>Sao chép liên kết</button>
+<p class="ok copied" hidden>Đã sao chép — giờ hãy mở Zamo, ứng dụng sẽ tìm thấy bản ghi.</p>
+<p class="muted">Dữ liệu bản ghi nằm trong liên kết sau dấu “#” và không được gửi tới trang này.</p>
+</article>
+<article lang="th" dir="ltr" data-title="เปิดลิงก์นี้ใน Zamo" hidden>
+<h1>เปิดลิงก์นี้ใน Zamo</h1>
+<p>นี่คือบันทึกของ Zamo หากติดตั้ง Zamo ไว้ ลิงก์จะเปิดในแอป</p>
+<p class="broken muted" hidden>ลิงก์ไม่สมบูรณ์ ขอให้ผู้ส่งส่งมาใหม่อีกครั้ง</p>
+<a class="btn primary open" href="#" hidden>เปิดใน Zamo</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">ติดตั้งจาก Google Play</a>
+<button class="btn quiet copy" type="button" hidden>คัดลอกลิงก์</button>
+<p class="ok copied" hidden>คัดลอกแล้ว — เปิด Zamo ได้เลย แอปจะพบบันทึกเอง</p>
+<p class="muted">ข้อมูลบันทึกอยู่ในลิงก์หลังเครื่องหมาย “#” และไม่ถูกส่งไปยังเว็บไซต์นี้</p>
+</article>
+<article lang="zh-Hans" dir="ltr" data-title="在 Zamo 中打开此链接" hidden>
+<h1>在 Zamo 中打开此链接</h1>
+<p>这是一条 Zamo 记录。如果已安装 Zamo，链接会在其中打开。</p>
+<p class="broken muted" hidden>链接不完整。请让发送者重新发送。</p>
+<a class="btn primary open" href="#" hidden>在 Zamo 中打开</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">从 Google Play 安装</a>
+<button class="btn quiet copy" type="button" hidden>复制链接</button>
+<p class="ok copied" hidden>已复制——现在打开 Zamo，它会找到这条记录。</p>
+<p class="muted">记录数据位于链接中“#”之后，不会发送到本网站。</p>
+</article>
+<article lang="zh-Hant" dir="ltr" data-title="在 Zamo 中開啟此連結" hidden>
+<h1>在 Zamo 中開啟此連結</h1>
+<p>這是一筆 Zamo 記錄。如果已安裝 Zamo，連結會在其中開啟。</p>
+<p class="broken muted" hidden>連結不完整。請傳送者重新傳送。</p>
+<a class="btn primary open" href="#" hidden>在 Zamo 中開啟</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">從 Google Play 安裝</a>
+<button class="btn quiet copy" type="button" hidden>複製連結</button>
+<p class="ok copied" hidden>已複製——現在開啟 Zamo，它會找到這筆記錄。</p>
+<p class="muted">記錄資料位於連結中「#」之後，不會傳送到本網站。</p>
+</article>
+<article lang="ja" dir="ltr" data-title="このリンクを Zamo で開いてください" hidden>
+<h1>このリンクを Zamo で開いてください</h1>
+<p>これは Zamo の記録です。Zamo がインストールされていれば、リンクはアプリで開きます。</p>
+<p class="broken muted" hidden>リンクが不完全です。送信者にもう一度送ってもらってください。</p>
+<a class="btn primary open" href="#" hidden>Zamo で開く</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">Google Play からインストール</a>
+<button class="btn quiet copy" type="button" hidden>リンクをコピー</button>
+<p class="ok copied" hidden>コピーしました。Zamo を開くと記録が見つかります。</p>
+<p class="muted">記録のデータはリンクの「#」より後ろにあり、このサイトには送信されません。</p>
+</article>
+<article lang="ko" dir="ltr" data-title="이 링크를 Zamo에서 여세요" hidden>
+<h1>이 링크를 Zamo에서 여세요</h1>
+<p>Zamo 기록입니다. Zamo가 설치되어 있으면 링크가 앱에서 열립니다.</p>
+<p class="broken muted" hidden>링크가 완전하지 않습니다. 보낸 사람에게 다시 보내 달라고 요청하세요.</p>
+<a class="btn primary open" href="#" hidden>Zamo에서 열기</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">Google Play에서 설치</a>
+<button class="btn quiet copy" type="button" hidden>링크 복사</button>
+<p class="ok copied" hidden>복사했습니다. 이제 Zamo를 열면 기록을 찾습니다.</p>
+<p class="muted">기록 데이터는 링크의 ‘#’ 뒤에 있으며 이 사이트로 전송되지 않습니다.</p>
+</article>
+<article lang="fa" dir="rtl" data-title="این پیوند را در Zamo باز کنید" hidden>
+<h1>این پیوند را در Zamo باز کنید</h1>
+<p>این یک یادداشت Zamo است. اگر Zamo نصب باشد، پیوند در آن باز می‌شود.</p>
+<p class="broken muted" hidden>پیوند ناقص است. از فرستنده بخواهید دوباره بفرستد.</p>
+<a class="btn primary open" href="#" hidden>باز کردن در Zamo</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">نصب از Google Play</a>
+<button class="btn quiet copy" type="button" hidden>کپی پیوند</button>
+<p class="ok copied" hidden>کپی شد — حالا Zamo را باز کنید، یادداشت را پیدا می‌کند.</p>
+<p class="muted">داده‌های یادداشت در پیوند پس از «#» است و به این سایت فرستاده نمی‌شود.</p>
+</article>
+<article lang="uz" dir="ltr" data-title="Bu havolani Zamo’da oching" hidden>
+<h1>Bu havolani Zamo’da oching</h1>
+<p>Bu Zamo yozuvi. Zamo o‘rnatilgan bo‘lsa, havola unda ochiladi.</p>
+<p class="broken muted" hidden>Havola to‘liq emas. Yuboruvchidan qayta yuborishni so‘rang.</p>
+<a class="btn primary open" href="#" hidden>Zamo’da ochish</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">Google Play’dan o‘rnatish</a>
+<button class="btn quiet copy" type="button" hidden>Havolani nusxalash</button>
+<p class="ok copied" hidden>Nusxalandi — endi Zamo’ni oching, u yozuvni topadi.</p>
+<p class="muted">Yozuv ma’lumotlari havolada «#» belgisidan keyin turadi va bu saytga yuborilmaydi.</p>
+</article>
+<article lang="ca" dir="ltr" data-title="Obre aquest enllaç a Zamo" hidden>
+<h1>Obre aquest enllaç a Zamo</h1>
+<p>És un registre de Zamo. Si tens Zamo instal·lat, l’enllaç s’obrirà a l’app.</p>
+<p class="broken muted" hidden>L’enllaç és incomplet. Demana que te’l tornin a enviar.</p>
+<a class="btn primary open" href="#" hidden>Obre a Zamo</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">Instal·la des de Google Play</a>
+<button class="btn quiet copy" type="button" hidden>Copia l’enllaç</button>
+<p class="ok copied" hidden>Copiat: ara obre Zamo i trobarà el registre.</p>
+<p class="muted">Les dades del registre són a l’enllaç després de «#» i no s’envien a aquest lloc.</p>
+</article>
+<article lang="hr" dir="ltr" data-title="Otvorite ovu poveznicu u Zamu" hidden>
+<h1>Otvorite ovu poveznicu u Zamu</h1>
+<p>Ovo je zapis iz Zama. Ako je Zamo instaliran, poveznica će se otvoriti u njemu.</p>
+<p class="broken muted" hidden>Poveznica je nepotpuna. Zamolite pošiljatelja da je pošalje ponovno.</p>
+<a class="btn primary open" href="#" hidden>Otvori u Zamu</a>
+<a class="btn secondary" href="https://play.google.com/store/apps/details?id=app.zamo" rel="noopener noreferrer">Instaliraj s Google Playa</a>
+<button class="btn quiet copy" type="button" hidden>Kopiraj poveznicu</button>
+<p class="ok copied" hidden>Kopirano — sada otvorite Zamo, pronaći će zapis.</p>
+<p class="muted">Podaci zapisa nalaze se u poveznici iza znaka „#” i ne šalju se ovoj stranici.</p>
+</article>
+</main>
+<script>
+(function(){
+  var tags = ["en", "ru", "kk", "uk", "es", "pt-BR", "pt-PT", "fr", "de", "it", "pl", "cs", "sk", "ro", "hu", "el", "nl", "sv", "da", "nb", "fi", "tr", "ar", "he", "hi", "bn", "ur", "ta", "te", "mr", "id", "ms", "vi", "th", "zh-Hans", "zh-Hant", "ja", "ko", "fa", "uz", "ca", "hr"];
+  function pick(){
+    var q = new URLSearchParams(location.search).get('lang');
+    var want = q ? [q] : (navigator.languages || [navigator.language || 'en']);
+    for (var i = 0; i < want.length; i++) {
+      var w = (want[i] || '').replace('_', '-'), l = w.toLowerCase(), p = l.split('-')[0];
+      for (var j = 0; j < tags.length; j++) if (tags[j].toLowerCase() === l) return tags[j];
+      if (p === 'zh') return /hant|tw|hk|mo/.test(l) ? 'zh-Hant' : 'zh-Hans';
+      if (p === 'pt') return /pt-pt|pt-ao|pt-mz/.test(l) ? 'pt-PT' : 'pt-BR';
+      if (p === 'no' || p === 'nn') return 'nb';
+      for (var k = 0; k < tags.length; k++) if (tags[k].toLowerCase().split('-')[0] === p) return tags[k];
+    }
+    return 'en';
+  }
+  // Данные записи — только из #, только в этой вкладке: никуда не отправляются.
+  var data = location.hash.slice(1);
+  var ok = /^[A-Za-z0-9_-]{8,4097}$/.test(data);
+  var android = /Android/i.test(navigator.userAgent);
+  function show(tag){
+    var arts = document.querySelectorAll('article[lang]');
+    for (var i = 0; i < arts.length; i++) arts[i].hidden = arts[i].lang !== tag;
+    var a = document.querySelector('article[lang="' + tag + '"]');
+    document.documentElement.lang = tag;
+    document.documentElement.dir = a.dir;
+    document.title = a.getAttribute('data-title');
+    document.getElementById('lang').value = tag;
+    a.querySelector('.broken').hidden = ok;
+    var open = a.querySelector('.open');
+    // Android: intent с package=app.zamo — данные уходят только в Zamo; без Zamo — Google Play.
+    open.hidden = !ok || !android;
+    if (ok && android) {
+      open.href = 'intent://zamo-promose.github.io/r?c=' + data +
+        '#Intent;scheme=https;package=app.zamo;S.browser_fallback_url=' +
+        encodeURIComponent('https://play.google.com/store/apps/details?id=app.zamo') + ';end';
+    }
+    a.querySelector('.copy').hidden = !ok;
+  }
+  var sel = document.getElementById('lang');
+  sel.addEventListener('change', function(){
+    history.replaceState(null, '', '?lang=' + sel.value + location.hash);
+    show(sel.value);
+  });
+  var copies = document.querySelectorAll('.copy');
+  for (var c = 0; c < copies.length; c++) copies[c].addEventListener('click', function(ev){
+    var art = ev.target.closest('article');
+    var link = 'https://zamo-promose.github.io/r#' + data;
+    function done(){ art.querySelector('.copied').hidden = false; }
+    if (navigator.clipboard) navigator.clipboard.writeText(link).then(done, function(){});
+  });
+  show(pick());
+})();
+</script>
+</body>
+</html>
