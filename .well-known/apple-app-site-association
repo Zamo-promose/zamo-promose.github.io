@@ -1,0 +1,19 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "X77J23GBK8.app.zamo"
+        ],
+        "components": [
+          {
+            "/": "/r"
+          },
+          {
+            "/": "/r/"
+          }
+        ]
+      }
+    ]
+  }
+}
